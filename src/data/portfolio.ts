@@ -16,7 +16,7 @@ export const portfolio: Portfolio = {
     tagline: "I build the part of the app you never see, and only notice when it breaks. So I make sure it doesn't",
     location: "Chennai",
     timezone: "IST (UTC+5:30)",
-    avatar: "/public/Syed image.jpg", 
+    avatar: "/Syed_image.jpg", 
     openToWork: true,
     yearsOfExperience: 3,
     summary: [
@@ -31,7 +31,7 @@ export const portfolio: Portfolio = {
     github: "https://github.com/syedusman5",
     linkedin: "https://www.linkedin.com/in/syedusman5",
     website: "",
-    resumeUrl: "/public/Syed_Usman_DotNet_Developer_Resume.pdf", // file in /public
+    resumeUrl: "/Syed_Usman_DotNet_Developer_Resume.pdf", // file in /public
   },
 
   stats: [
