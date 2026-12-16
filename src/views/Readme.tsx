@@ -31,7 +31,6 @@ export default function Readme({ ctx }: { ctx: Ctx }) {
           <p className="mt-1 font-mono text-sm text-vs-accent sm:text-base">{profile.title}</p>
           <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-vs-dim">
             <span className="inline-flex items-center gap-1"><MapPin size={13} /> {profile.location}</span>
-            <span>{profile.timezone}</span>
             {profile.openToWork && <span className="text-vs-green">● Available for hire</span>}
           </div>
         </div>
