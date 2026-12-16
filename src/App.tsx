@@ -8,7 +8,6 @@ import { BottomPanel, type Line } from "./components/BottomPanel";
 import { FileIcon } from "./components/bits";
 
 const { meta, profile } = portfolio;
-const isDesktop = () => window.matchMedia("(min-width: 768px)").matches;
 
 let nextId = 0;
 const welcome: Line[] = [
