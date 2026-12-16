@@ -45,7 +45,7 @@ export const commands: Record<string, Command> = {
     run: () => [
       <span className="font-bold text-white">{profile.name} — {profile.title}</span>,
       profile.tagline,
-      <Dim>{profile.location} · {profile.timezone}{profile.openToWork ? " · open to work" : ""}</Dim>,
+      <Dim>{profile.location} · {profile.openToWork ? " · open to work" : ""}</Dim>,
     ],
   },
   about: {
