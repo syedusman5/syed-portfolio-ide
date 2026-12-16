@@ -21,7 +21,7 @@ export default function App() {
   const [tabs, setTabs] = useState<string[]>(["readme", "engineer", "experience"]);
   const [active, setActive] = useState("readme");
   const [drawer, setDrawer] = useState(false);
-  const [panelOpen, setPanelOpen] = useState(isDesktop);
+  const [panelOpen, setPanelOpen] = useState(false);
   const [lines, setLines] = useState<Line[]>(welcome);
   const [history, setHistory] = useState<string[]>([]);
   const [focusKey, setFocusKey] = useState(0);
