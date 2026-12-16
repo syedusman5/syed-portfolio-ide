@@ -21,7 +21,6 @@ export function EngineerCs() {
     <>    <Kw>public string</Kw> <Prop>Name</Prop>     =&gt; <Str>"{profile.name}"</Str>;</>,
     <>    <Kw>public string</Kw> <Prop>Role</Prop>     =&gt; <Str>"{profile.title}"</Str>;</>,
     <>    <Kw>public string</Kw> <Prop>Location</Prop> =&gt; <Str>"{profile.location}"</Str>;</>,
-    <>    <Kw>public string</Kw> <Prop>TimeZone</Prop> =&gt; <Str>"{profile.timezone}"</Str>;</>,
     <>    <Kw>public double</Kw> <Prop>Experience</Prop> =&gt; <Num>{profile.yearsOfExperience}</Num>; <Cm>// years</Cm></>,
     <>    <Kw>public bool</Kw>   <Prop>OpenToWork</Prop> =&gt; <Kw>{String(profile.openToWork)}</Kw>;</>,
     "",

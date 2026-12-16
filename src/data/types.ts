@@ -20,7 +20,6 @@ export interface Profile {
   title: string;
   tagline: string;
   location: string;
-  timezone: string;
   /** Path to your photo in /public, e.g. "./avatar.jpg". Leave "" for an initials avatar */
   avatar: string;
   openToWork: boolean;
