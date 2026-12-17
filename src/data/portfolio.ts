@@ -3,7 +3,7 @@ import type { Portfolio } from "./types";
 export const portfolio: Portfolio = {
   meta: {
     logoText: "</>",
-    logoImage: "",
+    logoImage: "/visual studio logo.png",
     solutionName: "Syedusman.Portfolio",
     projectName: "Syedusman.Api",
     promptPath: "D:\\syedusman\\Syedusman.Portfolio",
@@ -12,7 +12,7 @@ export const portfolio: Portfolio = {
   profile: {
     name: "Syed Usman A",
     initials: "SYD",
-    title: "Backend Engineer · .NET",
+    title: "Backend Engineer | .NET",
     tagline: "I build the part of the app you never see, and only notice when it breaks. So I make sure it doesn't",
     location: "Chennai",
     avatar: "/Syed_image.jpg", 
